@@ -1,0 +1,50 @@
+body{
+  padding:0;
+  margin:0;
+  background-image: url("photo.jpg");
+  background-size: cover;
+  width:100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+.container{
+  height:900px;
+  width:900px;
+  
+
+}
+h2{
+  color: white;
+  font-size: 30px;
+  padding: 20px;
+  margin-bottom: 50px;
+}
+textarea{
+  margin: 20px;
+  height:100px;
+  width:400px;
+  border-radius: 5px;
+}
+p{
+  color:white;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+p input{
+  height:20px;
+  width:150px;
+  cursor: pointer;
+}
+button{
+  height:40px;
+  width:100px;
+  margin:10px;
+  cursor: pointer;
+}
+button:hover{
+  background-color: rgba(138, 133, 133, 0.918);
+}
